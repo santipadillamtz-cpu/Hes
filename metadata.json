@@ -1,0 +1,6 @@
+{
+  "name": "Construcción 3D",
+  "description": "Un divertido e intuitivo videojuego de construcción en 3D con perspectiva isométrica. Crea tus mundos, supera retos y guarda tus diseños.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Isometric 3D Cube Foreground Asset -->
+    <!-- Top Face (Bright Gold) -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M54,26 L78,36 L54,46 L30,36 Z" />
+        
+    <!-- Left Face (Medium Amber) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M30,36 L54,46 L54,78 L30,68 Z" />
+        
+    <!-- Right Face (Dark Amber Shadow) -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M54,46 L78,36 L78,68 L54,78 Z" />
+        
+    <!-- Shading Highlight (Top inner edge) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.4"
+        android:pathData="M30,36 L54,46 L78,36" />
+        
+    <!-- Shading Outline (Outer boundary) -->
+    <path
+        android:strokeColor="#78350F"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M30,36 L54,26 L78,36 L78,68 L54,78 L30,68 Z M30,36 L54,46 L78,36 M54,46 L54,78" />
+</vector>
